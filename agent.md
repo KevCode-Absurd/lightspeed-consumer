@@ -11,7 +11,7 @@ One-pager on Zave: zave.html, or Kevin-Mark-Zave-one-pager.pdf
 I'm Kevin. I've founded four companies, run ads for consumer brands, worked at Accenture and Ola Electric, and built AI agents. So I've seen why some brands keep their customers and others have to keep buying them. I want to use that to find consumer founders for Lightspeed.
 
 ## Five facts and how each one helps
-- 4 companies founded since 2019, in AI chatbots, marketing, childproofing products and AI agents. I have found first customers, packed the orders and closed the books. So I can ask a founder the right questions early, and help with the part they are stuck on.
+- 4 companies founded since 2019, in AI chatbots, marketing, childproofing products and AI agents. My marketing consultancy earned over ₹80 lakh, with US fintech clients. I have found first customers and closed the books, so I can help a founder with both.
 - $10M+ in client revenue from 1,500+ ad campaigns on Meta, Google and other platforms. I know what works for fashion, jewellery, education and software brands, and what does not. When a founder shows me growth, I can tell how much of it was bought.
 - 2 AI systems in use, one for C-suite leaders that I helped design at Accenture, and one for D2C brands that I built. Mine runs on four brands, with more than 30 planned by the end of January. I can use a founder's product, find where it breaks and judge how hard it is to copy.
 - 3rd in the country in XAT, then an MBA in finance at XLRI and CFA Level I. In one project I helped cut a list of 1,000 companies to about 60, and wrote over 50 one-pagers. I can map a market and write the memo.
@@ -21,7 +21,7 @@ I'm Kevin. I've founded four companies, run ads for consumer brands, worked at A
 My father ran a business, and from a young age I wanted to know how it worked. I have been working with startups ever since, and each one left me with a question I still ask.
 
 ### I started two companies straight out of engineering (2019)
-AbsurdAI built chatbots for businesses, three years before ChatGPT. Xperuse was a marketing consultancy, and it went on to earn more than ₹80 lakh. The chatbots were early and the consultancy had customers from the start. That difference taught me to ask who needs something now, before I ask how good it is.
+AbsurdAI built chatbots for businesses, three years before ChatGPT. Xperuse was a marketing consultancy with US fintech clients. It went on to earn more than ₹80 lakh and kept over 90% of it as profit. The chatbots were early and the consultancy had customers from the start. That difference taught me to ask who needs something now, before I ask how good it is.
 The question it left me: Who needs this today?
 
 ### Then I found customers for other founders (2020 to 2024)
@@ -121,7 +121,7 @@ How the market gets bigger:
 ## Six disciplines I would bring to every new founder you meet
 I have worked in advertising, go-to-market and AI, studied finance, and founded four companies. I did it in companies from one person to Accenture, and across fashion, jewellery, education, software and electric vehicles. So I can check the founder, the customer, the product and the numbers of one company in the same week.
 ### Founder
-- Where I learned it: I have founded four companies since 2019, in AI chatbots, marketing, childproofing products and AI agents.
+- Where I learned it: I have founded four companies since 2019. My marketing consultancy earned over ₹80 lakh with US fintech clients, and I built a childproofing brand from scratch.
 - What I ask a new company: Why is this founder the right person for this problem?
 - How I find the answer: I ask how they found their first ten customers and what they changed after that. I have done it four times, so I can follow up on the details.
 - What you get: A clear view on the founder, with notes from people who have worked with them.
@@ -171,7 +171,7 @@ I have worked in advertising, go-to-market and AI, studied finance, and founded 
 
 ## Work and study
 - 2019: B.E. Mechanical Engineering, Anna University, Chennai.
-- October 2019: founded AbsurdAI (chatbots) and Xperuse (marketing consultancy, more than Rs 80 lakh earned).
+- October 2019: founded AbsurdAI (chatbots) and Xperuse (marketing consultancy with US fintech clients, more than Rs 80 lakh earned at a net margin above 90%).
 - October 2020 to May 2024: Brandslane, media buyer. 1,500+ campaigns, more than $10 million in client revenue, over $8 million of it attributed directly to my work.
 - Peach Bucket: my own childproofing brand. 100+ orders at a 15% net margin.
 - 2024 to 2026: MBA in finance, XLRI. XAT rank 3. CFA Level I passed; Level II result awaited.
