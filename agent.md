@@ -8,7 +8,7 @@ The app I built: https://useaiblocks.com/d2c/founders
 One-pager on Zave: zave.html, or Kevin-Mark-Zave-one-pager.pdf
 
 ## In short
-I can find the founder, read the customer and check the numbers. I am Kevin. I have founded four companies, run ads for consumer brands, built AI for senior leaders, worked in M&A and invested my own money. I want to use all of it to find consumer founders for Lightspeed.
+I'm Kevin. I've founded four companies, run ads for consumer brands, built AI for senior leaders, worked in M&A and invested my own money. I want to use all of it to find consumer founders for Lightspeed.
 
 ## Five facts and how each one helps
 - 4 companies founded since 2019, in AI chatbots, marketing, childproofing products and AI agents. I have found first customers, packed the orders and closed the books. So I can ask a founder the right questions early, and help with the part they are stuck on.
