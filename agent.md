@@ -12,7 +12,7 @@ I'm Kevin. I've worked across fashion, healthcare, fintech and construction, as 
 
 ## Five facts and how each one helps
 - 4 companies founded since 2019, in AI chatbots, marketing, childproofing products and AI agents. My marketing consultancy earned over ₹80 lakh, from fintech, healthcare, construction and education clients. So I can help a founder find their first customers.
-- $10M+ in client revenue from 1,500+ ad campaigns on Meta, Google and other platforms. I know what works for fashion, jewellery, education and software brands, and what does not. When a founder shows me growth, I can tell how much of it was bought.
+- $10M+ in client revenue from 1,500+ ad campaigns on Meta, Google and other platforms. I know what works for fashion, jewellery, education and SaaS brands, and what does not. When a founder shows me growth, I can tell how much of it was bought.
 - 2 AI systems in use, one for C-suite leaders that I helped design at Accenture, and one for D2C brands that I built. Mine runs on four brands, with more than 30 planned by the end of January. I can use a founder's product, find where it breaks and judge how hard it is to copy.
 - 3rd in the country in XAT, then an MBA in finance at XLRI and CFA Level I. In one project I helped cut a list of 1,000 companies to about 60, and wrote over 50 one-pagers. I can map a market and write the memo.
 - 15.8% a year on my own money since 2021, against 11.8% for a Nifty 500 fund. The portfolio peaked at ₹1.16 crore. For the risk it took, it beat 96% of 184 Indian equity funds. I am used to making a call and being measured on it.
@@ -25,7 +25,7 @@ AbsurdAI built chatbots for businesses, three years before ChatGPT. Xperuse was 
 The question it left me: Who needs this today?
 
 ### Then I found customers for other founders (2020 to 2024)
-I ran more than 1,500 ad campaigns for brands in fashion, jewellery, education and software, and they brought in over $10 million. Some of those brands went from under ₹5 lakh a month to more than ₹1 crore. At one, repeat buyers went from 10% to 30% in three years. I still look at that number first, because ads can bring people in once and only the product brings them back.
+I ran more than 1,500 ad campaigns for brands in fashion, jewellery, education and SaaS, and they brought in over $10 million. Some of those brands went from under ₹5 lakh a month to more than ₹1 crore. At one, repeat buyers went from 10% to 30% in three years. I still look at that number first, because ads can bring people in once and only the product brings them back.
 The question it left me: Do people come back?
 
 ### I built a brand of my own (On the side)
@@ -119,7 +119,7 @@ How the market gets bigger:
 - Then $170–180B The household's shopping All of India's online shopping by 2030. With UPI and store connections, one agent could reorder the groceries, pay the bill or book the trip.
 
 ## Six disciplines I would bring to every new founder you meet
-I have worked in advertising, go-to-market and AI, studied finance, and founded four companies. I did it in companies from bootstrapped to venture-backed, and across fashion, jewellery, education, healthcare, construction, fintech, software and electric vehicles. So I can check the founder, the customer, the product and the numbers of one company in the same week.
+I have worked in advertising, go-to-market and AI, studied finance, and founded four companies. I did it in companies from bootstrapped to venture-backed, and across fashion, jewellery, education, healthcare, construction, fintech, SaaS and electric vehicles. So I can check the founder, the customer, the product and the numbers of one company in the same week.
 ### Founder
 - Where I learned it: I have founded four companies since 2019. My marketing consultancy earned over ₹80 lakh from clients in fintech, healthcare, construction, motorcycle safety and Montessori education, and I built a childproofing brand from scratch.
 - What I ask a new company: Why is this founder the right person for this problem?
