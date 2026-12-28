@@ -8,12 +8,12 @@ The app I built: https://useaiblocks.com/d2c/founders
 One-pager on Zave: zave.html, or Kevin-Mark-Zave-one-pager.pdf
 
 ## In short
-I'm Kevin. I've founded four companies, run ads for consumer brands, built AI for senior leaders, worked in M&A and invested my own money. I want to use all of it to find consumer founders for Lightspeed.
+I'm Kevin. I've founded four companies, run ads for consumer brands, built AI agents, worked in M&A and invested my own money. So I've seen why some brands keep their customers and others have to keep buying them. I want to use that to find consumer founders for Lightspeed.
 
 ## Five facts and how each one helps
 - 4 companies founded since 2019, in AI chatbots, marketing, childproofing products and AI agents. I have found first customers, packed the orders and closed the books. So I can ask a founder the right questions early, and help with the part they are stuck on.
 - $10M+ in client revenue from 1,500+ ad campaigns on Meta, Google and other platforms. I know what works for fashion, jewellery, education and software brands, and what does not. When a founder shows me growth, I can tell how much of it was bought.
-- 2 AI systems built and deployed, one for C-suite leaders at Accenture and one for D2C brands. The second runs on four brands, with more than 30 planned by the end of January. I can use a founder's product, find where it breaks and judge how hard it is to copy.
+- 2 AI systems in use, one for C-suite leaders that I helped design at Accenture, and one for D2C brands that I built. Mine runs on four brands, with more than 30 planned by the end of January. I can use a founder's product, find where it breaks and judge how hard it is to copy.
 - 1,000+ companies screened at an M&A firm, after an MBA in finance at XLRI and CFA Level I. We took that list down to about 60, and I wrote over 50 one-pagers. I can map a market, build your shortlist and write the memo.
 - 15.8% a year on my own money since 2021, against 11.8% for a Nifty 500 fund. The portfolio peaked at ₹1.16 crore. For the risk it took, it beat 96% of 184 Indian equity funds. I am used to making a call and being measured on it.
 
@@ -25,7 +25,7 @@ AbsurdAI built chatbots for businesses, three years before ChatGPT. Xperuse was 
 The question it left me: Who needs this today?
 
 ### Then I found customers for other founders (2020 to 2024)
-I ran more than 1,500 ad campaigns for brands in fashion, jewellery, education and software, and they brought in over $10 million. At one brand, repeat buyers went from 10% to 30% in three years. I still look at that number first, because ads can bring people in once and only the product brings them back.
+I ran more than 1,500 ad campaigns for brands in fashion, jewellery, education and software, and they brought in over $10 million. Some of those brands went from under ₹5 lakh a month to more than ₹1 crore. At one, repeat buyers went from 10% to 30% in three years. I still look at that number first, because ads can bring people in once and only the product brings them back.
 The question it left me: Do people come back?
 
 ### I built a brand of my own (On the side)
@@ -37,11 +37,11 @@ I came third in the country in XAT and did my MBA in finance at XLRI. At an M&A 
 The question it left me: What would change my mind?
 
 ### Then I worked inside larger companies (2025 to 2026)
-At Accenture I built and deployed an AI system for C-suite leaders. At Ola Electric I worked on the Roadster launch and tracked more than 1,175 stores. At AllHome I met distributors in a very traditional trade, and looked for the incentive that would make them try something new. In each one, a good product still had to change how people worked.
+At Accenture I worked on the requirements and design of an AI system for C-suite leaders. At Ola Electric I worked on the Roadster launch and tracked more than 1,175 stores. At AllHome I met distributors in a very traditional trade, and looked for the incentive that would make them try something new. In each one, a good product still had to change how people worked.
 The question it left me: Will people change a habit for it?
 
 ### Now I build AI for founders (Now)
-At AI Blocks I have built a library of about 500 agents, and an operating system for D2C brands that runs on four brands today. It asks the owner before it changes anything, because a mistake costs them real money. I spend as much time trying to break it as I do building it.
+While running ads for several brands, I saw days that looked great and still lost money. So at AI Blocks I built an operating system for D2C brands that shows the real profit, and it runs on four of them today. It asks the owner before it changes anything, because a mistake costs them real money.
 The question it left me: What happens when it goes wrong?
 
 ## The app I am proudest of: an AI operating system for D2C brands
@@ -67,16 +67,51 @@ Three choices I made, and what each one cost:
 Product: https://useaiblocks.com/d2c/founders
 
 
+## What my work has taught me to look for in a young consumer company
+I have seen young companies as a founder, as the person running their ads, as an analyst in M&A and as an investor. Each one showed me something that I would have missed from the others.
+
+### A 3x return can hide money that was wasted
+- What the dashboard shows for ₹35,000 a day: 3x
+- What the first ₹20,000 brought back: 4x
+- What the next ₹15,000 brought back: 1.7x
+A worked example. At ₹20,000 a day an ad returns 4x. At ₹35,000 it returns 3x, which still looks healthy, but the extra money returned only 1.7x. A new round of funding is spent on that last part, so I look there first.
+
+- Profit after the ads, for each product. When I ran four or five brands at once, some of the best-looking days lost money. The ads had pushed products with thin margins, and the return on ad spend did not show it. I would ask: What is left on your best-selling product after the ads, the delivery and the returns?
+- People who come back at full price. At one brand I worked with, repeat buyers went from 10% to 30% and the margin improved with it. Installs and first orders can be bought, so I look for the third order. I would ask: How many customers have ordered three times without a discount?
+- A need that comes around again. Peach Bucket taught me that parents pay quickly when it is about their child's safety. But a home is childproofed once, so every sale needed a new customer. I would ask: How often does the same person need this in a year?
+- A way to profit that size makes easier. If a customer costs more than they ever bring back, growing faster only burns the cash faster. I look for a cost that falls as the company grows, such as delivery, or for people who bring their friends. I would ask: If you stopped advertising for a month, what would happen to sales?
+- Enough patience for the product. People buy a snack in a minute and a gold bangle over weeks. I gave jewellery ads at least two weeks before I judged them, and I would judge a founder's numbers in the same way. I would ask: How long does a customer take to decide, and to buy again?
+- Something a bigger budget cannot buy. I have invested in listed companies for almost six years and watched many come and go. A habit, a lower cost and a network are hard to take away. A head start usually is not enough. I would ask: If Amazon copied this next month, why would your customer stay?
+
+### When ads can grow a company, and where I would start
+Ads work when a customer brings back more than they cost, soon enough to pay for the next one. After that, the right channel depends on how people decide.
+
+| If people | I would start with | And check this first |
+|---|---|---|
+| See it and want it, like fashion or jewellery | Instagram and Facebook | Whether the first order can pay for the ad |
+| Already search for it, like a course or a tool | Google Search | How many people search each month, because ads cannot add more |
+| Ask others first, like finance or health | Reddit, YouTube and creators | What people say about it when the company is not there |
+| Buy it every week, like food or personal care | Quick commerce | Whether the second order comes without an offer |
+| Need it once in a few years, like childproofing | Search, shops and referrals | Whether one sale can pay for everything |
+
+### What I think happens next in shopping
+1. An AI agent does the comparing. People will hand over the things they buy again and again, such as groceries and face wash.
+2. A paid spot in search is worth less. An agent looks at the price, the rating and the delivery time, so a brand cannot win it with a better photo.
+3. Brands pay to be picked. They will want to know which products they lost to, and why. Ads will still matter for things people enjoy choosing.
+4. New companies sell them that answer. This is the first market I would map for you, because the shopper's agent and the brand's tools will both be new.
+
+I would be wrong if the large stores keep outside agents out and shoppers are happy to stay with one store. So I would watch how many stores open their checkout to an agent.
+
 ## The company I would back: Zave
 I would back Zave, an AI assistant that compares prices across India's shopping apps
 Hiren Patel, who led enterprise at Plum, and Ravi Kumar, a senior developer at Fynd, run it from Bengaluru. A shopper opens any shopping app, asks Zave a question, and gets a pick, a reason and a discounted voucher.
 Every large store is building an assistant for its own shelf. Zave compares all of them, so it can work for the shopper. Here is what I found when I looked at it from six sides.
 - Who needs this today? Anyone who shops in more than one app. The same face wash can have a different price in each one, and none of them will show you the others. Zave went from about 108,000 installs in March to 1.5 million in December.
-- Do people come back? This is what I would check first. About 30 of the newest 199 reviews mention vouchers, and only one mentions comparing prices. I would ask how many people order again in month three without a voucher.
-- What is left after every cost? More, once brands pay directly. At 6%, a store pays about ₹120 on a ₹2,000 order. A D2C brand pays Meta about ₹502 on average to find one new customer, so the larger income is there.
-- Will people change a habit for it? They have started to. In India's eight largest cities, 92% of shoppers have used AI while shopping. Zave does not place orders yet, so the next step is to let a shopper approve one inside the app.
+- Do people come back? This is what I would check first. About 30 of the newest 199 reviews mention vouchers, and only one mentions comparing prices. I would ask how many people order again within 90 days without one.
+- What is left after every cost? More, once brands pay directly. On a ₹2,000 beauty order, Amazon's published rate now pays ₹35. A D2C brand pays Meta about ₹502 on average to find one new customer, so lasting income is more likely to come from brands.
+- Will people change a habit for it? They have started to. In a survey of 6,218 online shoppers, 51% had asked an AI chatbot about something they wanted to buy in the past three months. Zave does not place orders yet, so the next step is to let a shopper approve one inside the app.
 - What happens when it goes wrong? Zave lives by other companies' rules. Amazon cut its beauty commission in India from 10% to 1.75% in four months. Google also bars an app that reads the screen this way from placing orders by itself. Direct deals with brands and stores reduce both risks.
-- What would change my mind? Flash AI raised $12.5 million for a similar idea, and it is closing this month. So I wrote down what has to be different here. These three things need to be true within 18 months.
+- What would change my mind? Flash AI raised $12.5 million for a similar idea and switched off on 5 December. So I wrote down what has to be different here. These three things need to be true within 18 months.
 
 How the market gets bigger:
 - Today ₹600 crore Vouchers and price checks What CashKaro earned in FY26 from brands that pay for each sale. It shows that Indians will open a second app to save money.
@@ -104,7 +139,7 @@ I have worked in finance, M&A, advertising, go-to-market and AI, and as a founde
 - What you get: The cheapest way to reach the next thousand customers, and what could block it.
 - Used in electric vehicles and traditional distribution
 ### AI
-- Where I learned it: I built an AI operating system for D2C brands, a library of about 500 agents, and an AI system for C-suite leaders at Accenture.
+- Where I learned it: I built an AI operating system for D2C brands and a library of about 500 agents, and I worked on an AI system for C-suite leaders at Accenture.
 - What I ask a new company: Does the product work, and could another team copy it in a month?
 - How I find the answer: I use it for a week, try to break it, and test it against a plain AI model without knowing which answer is which.
 - What you get: One page on what works, what breaks and what is hard to copy.
@@ -143,7 +178,7 @@ I have worked in finance, M&A, advertising, go-to-market and AI, and as a founde
 - 2025: Acumen Advisors, M&A. 1,000+ companies screened to about 60, 50+ one-pagers, three deal books.
 - 2025: Ola Electric, strategy and go-to-market.
 - April to May 2026: AllHome, go-to-market.
-- May to October 2026: Accenture, built and deployed an AI system for C-suite leaders.
+- May to October 2026: Accenture, requirements and design of an AI system for C-suite leaders.
 - September 2026 to now: founder, AI Blocks.
 
 ## Investing my own money
@@ -151,6 +186,6 @@ I have worked in finance, M&A, advertising, go-to-market and AI, and as a founde
 
 ## Why I can judge a company early
 A new company has very little to look at. There is a founder, an early product, a few customers and a rough set of numbers. I have been the founder, built the product, paid for the customers and closed the books, so I know what good looks like in each one.
-Each part of my work helps you at a different step. I know a lot of people in D2C and e-commerce, so I can hear about a new brand early and call someone who has bought from it. Four years of running ads help me see whether its growth will last once the spending stops. I build AI every day, so I can tell what the product really does and how soon someone else could copy it. Finance and M&A help me size the market, find the rivals and write the case for and against.
-I also change my mind when the facts change. Before I argue for a company, I write down what has to be true and the one number that would prove me wrong. For Zave, that is how many people order again without a voucher. If that number came back weak, I would tell you to pass.
-I started an AI company in 2019, three years before ChatGPT. I like finding something early and working out whether it is real, and I want to do that for Lightspeed with founders across India.
+So I can help at every step. I can hear about a new brand early from people I know in D2C, use the product, work out whether its growth will last once the ads stop, size the market, and write the case for and against.
+I also change my mind when the facts change. Before I argue for a company, I write down what has to be true and the one number that would prove me wrong. While writing about Zave, I found that Amazon had cut its commission and that a rival with more money had closed. So I changed what I would ask it to prove, and I would still tell you to pass if people only order again with a voucher.
+I started an AI company in 2019, three years before ChatGPT, and I have wanted to work in venture for a long time. I like finding something early and working out whether it is real, and I want to do that for Lightspeed with founders across India.
