@@ -8,13 +8,13 @@ The app I built: https://useaiblocks.com/d2c/founders
 One-pager on Zave: zave.html, or Kevin-Mark-Zave-one-pager.pdf
 
 ## In short
-I'm Kevin. I've founded four companies, run ads for consumer brands, built AI agents, worked in M&A and invested my own money. So I've seen why some brands keep their customers and others have to keep buying them. I want to use that to find consumer founders for Lightspeed.
+I'm Kevin. I've founded four companies, run ads for consumer brands, worked at Accenture and Ola Electric, and built AI agents. So I've seen why some brands keep their customers and others have to keep buying them. I want to use that to find consumer founders for Lightspeed.
 
 ## Five facts and how each one helps
 - 4 companies founded since 2019, in AI chatbots, marketing, childproofing products and AI agents. I have found first customers, packed the orders and closed the books. So I can ask a founder the right questions early, and help with the part they are stuck on.
 - $10M+ in client revenue from 1,500+ ad campaigns on Meta, Google and other platforms. I know what works for fashion, jewellery, education and software brands, and what does not. When a founder shows me growth, I can tell how much of it was bought.
 - 2 AI systems in use, one for C-suite leaders that I helped design at Accenture, and one for D2C brands that I built. Mine runs on four brands, with more than 30 planned by the end of January. I can use a founder's product, find where it breaks and judge how hard it is to copy.
-- 1,000+ companies screened at an M&A firm, after an MBA in finance at XLRI and CFA Level I. We took that list down to about 60, and I wrote over 50 one-pagers. I can map a market, build your shortlist and write the memo.
+- 3rd in the country in XAT, then an MBA in finance at XLRI and CFA Level I. In one project I helped cut a list of 1,000 companies to about 60, and wrote over 50 one-pagers. I can map a market and write the memo.
 - 15.8% a year on my own money since 2021, against 11.8% for a Nifty 500 fund. The portfolio peaked at ₹1.16 crore. For the risk it took, it beat 96% of 184 Indian equity funds. I am used to making a call and being measured on it.
 
 ## My story
@@ -33,7 +33,7 @@ Peach Bucket sold childproofing products to parents. I did all of it, from the p
 The question it left me: What is left after every cost?
 
 ### I went back to study what a business is worth (2024 to 2026)
-I came third in the country in XAT and did my MBA in finance at XLRI. At an M&A firm I helped take more than 1,000 companies down to about 60. I was also investing my own money. One share turned ₹100 into ₹431. Another turned ₹100 into ₹23, because I held it long after my reason for buying it was gone.
+I came third in the country in XAT and did my MBA in finance at XLRI. On an M&A project I helped take more than 1,000 companies down to about 60. I was also investing my own money. One share turned ₹100 into ₹431. Another turned ₹100 into ₹23, because I held it long after my reason for buying it was gone.
 The question it left me: What would change my mind?
 
 ### Then I worked inside larger companies (2025 to 2026)
@@ -68,7 +68,7 @@ Product: https://useaiblocks.com/d2c/founders
 
 
 ## What my work has taught me to look for in a young consumer company
-I have seen young companies as a founder, as the person running their ads, as an analyst in M&A and as an investor. Each one showed me something that I would have missed from the others.
+I have seen young companies as a founder, as the person running their ads, and as an investor. I have also worked inside large ones, at Accenture and Ola Electric. Each one showed me something that I would have missed from the others.
 
 ### A 3x return can hide money that was wasted
 - What the dashboard shows for ₹35,000 a day: 3x
@@ -119,7 +119,7 @@ How the market gets bigger:
 - Then $170–180B The household's shopping All of India's online shopping by 2030. With UPI and store connections, one agent could reorder the groceries, pay the bill or book the trip.
 
 ## Six disciplines I would bring to every new founder you meet
-I have worked in finance, M&A, advertising, go-to-market and AI, and as a founder. I did it in companies from one person to Accenture, and across fashion, jewellery, education, software and electric vehicles. So I can check the founder, the customer, the product and the numbers of one company in the same week.
+I have worked in advertising, go-to-market and AI, studied finance, and founded four companies. I did it in companies from one person to Accenture, and across fashion, jewellery, education, software and electric vehicles. So I can check the founder, the customer, the product and the numbers of one company in the same week.
 ### Founder
 - Where I learned it: I have founded four companies since 2019, in AI chatbots, marketing, childproofing products and AI agents.
 - What I ask a new company: Why is this founder the right person for this problem?
@@ -150,8 +150,8 @@ I have worked in finance, M&A, advertising, go-to-market and AI, and as a founde
 - How I find the answer: I rebuild the profit on one order from the price, the commission, the delivery, the ads and the returns. Then I size the market from the number of customers and what each one pays.
 - What you get: The profit on one customer, the size of the market, and what has to be true.
 - Used on my own portfolio since 2021
-### M&A
-- Where I learned it: At Acumen Advisors I helped take more than 1,000 companies down to about 60, wrote over 50 one-pagers and prepared three deal books.
+### Market mapping
+- Where I learned it: On an M&A project at Acumen Advisors during my MBA, I helped take more than 1,000 companies down to about 60, wrote over 50 one-pagers and prepared three deal books.
 - What I ask a new company: Who else does this, and who could want to buy the company one day?
 - How I find the answer: I list every company in the market, remove the ones that fail on clear rules, and write down why each one went.
 - What you get: A map of the market, a shortlist with reasons, and the likely buyers.
@@ -162,7 +162,7 @@ I have worked in finance, M&A, advertising, go-to-market and AI, and as a founde
 - Build an agent that looks for new companies every night. It would read app rankings, new reviews, new ads, launches and job posts, and pick out the ones that changed. I already run agents that check brands overnight, so I can have a first version working in a month.
 - Spot growth before a company announces it. For Zave I compared installs on four dates and saw it go from about 108,000 to 1.5 million in nine months. I also sorted its newest 199 reviews to see why people came. All of it was public.
 - Write a first message that is worth a reply. I would send the founder something they can use, such as what their newest reviews complain about, or which of a rival's ads has run the longest.
-- Take the long list down to a memo. I did this at an M&A firm, from more than 1,000 companies to about 60. My one-pager on Zave shows how I would write one for you.
+- Take the long list down to a memo. I did this on an M&A project during my MBA, from more than 1,000 companies to about 60. My one-pager on Zave shows how I would write one for you.
 
 ## First three months
 - First two weeks: Map one market. I would pick one theme with a partner, starting with AI agents that shop, pay and book for Indian families. I would list every company in it, with the founder, the stage and the public numbers.
@@ -175,7 +175,7 @@ I have worked in finance, M&A, advertising, go-to-market and AI, and as a founde
 - October 2020 to May 2024: Brandslane, media buyer. 1,500+ campaigns, more than $10 million in client revenue, over $8 million of it attributed directly to my work.
 - Peach Bucket: my own childproofing brand. 100+ orders at a 15% net margin.
 - 2024 to 2026: MBA in finance, XLRI. XAT rank 3. CFA Level I passed; Level II result awaited.
-- 2025: Acumen Advisors, M&A. 1,000+ companies screened to about 60, 50+ one-pagers, three deal books.
+- 2025: Acumen Advisors, an M&A project during the MBA. 1,000+ companies screened to about 60, 50+ one-pagers, three deal books.
 - 2025: Ola Electric, strategy and go-to-market.
 - April to May 2026: AllHome, go-to-market.
 - May to October 2026: Accenture, requirements and design of an AI system for C-suite leaders.
