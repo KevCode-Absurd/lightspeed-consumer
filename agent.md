@@ -8,7 +8,7 @@ The app I built: https://useaiblocks.com/d2c/founders
 One-pager on Zave: zave.html, or Kevin-Mark-Zave-one-pager.pdf
 
 ## In short
-I'm Kevin. I've founded four companies, run ads for consumer brands, worked at Accenture and Ola Electric, and built AI agents. So I've seen why some brands keep their customers and others have to keep buying them. I want to use that to find consumer founders for Lightspeed.
+I'm Kevin. I've worked across fashion, healthcare, fintech and construction, as a founder, marketer and investor. So I've seen why some brands keep their customers and others have to keep buying them. I want to use that to find consumer founders for Lightspeed.
 
 ## Five facts and how each one helps
 - 4 companies founded since 2019, in AI chatbots, marketing, childproofing products and AI agents. My marketing consultancy earned over ₹80 lakh, from fintech, healthcare, construction and education clients. So I can help a founder find their first customers.
@@ -119,7 +119,7 @@ How the market gets bigger:
 - Then $170–180B The household's shopping All of India's online shopping by 2030. With UPI and store connections, one agent could reorder the groceries, pay the bill or book the trip.
 
 ## Six disciplines I would bring to every new founder you meet
-I have worked in advertising, go-to-market and AI, studied finance, and founded four companies. I did it in companies from one person to Accenture, and across fashion, jewellery, education, software and electric vehicles. So I can check the founder, the customer, the product and the numbers of one company in the same week.
+I have worked in advertising, go-to-market and AI, studied finance, and founded four companies. I did it in companies from bootstrapped to venture-backed, and across fashion, jewellery, education, healthcare, construction, fintech, software and electric vehicles. So I can check the founder, the customer, the product and the numbers of one company in the same week.
 ### Founder
 - Where I learned it: I have founded four companies since 2019. My marketing consultancy earned over ₹80 lakh from clients in fintech, healthcare, construction, motorcycle safety and Montessori education, and I built a childproofing brand from scratch.
 - What I ask a new company: Why is this founder the right person for this problem?
