@@ -1,7 +1,7 @@
 (()=>{
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const root=document.documentElement,calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const clamp=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));
+let len;const clamp=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));
 
 /* light and dark */
 const tb=$('.theme'),KEY='km-theme';
@@ -31,6 +31,14 @@ $$('.who').forEach(b=>{let t;b.onclick=()=>{$$('.who.say').forEach(x=>x!==b&&x.c
 $$('.row>button').forEach(b=>b.onclick=()=>{const r=b.parentElement,o=!r.classList.contains('open');$$('.row.open',r.parentElement).forEach(x=>{x.classList.remove('open');$('button',x).setAttribute('aria-expanded',false);$('.more',x).inert=true});if(o){r.classList.add('open');b.setAttribute('aria-expanded',true);$('.more',r).inert=false}});
 $$('.row:not(.open) .more').forEach(m=>m.inert=true);
 
+/* the lift: scroll takes me down through a business, one floor at a time */
+const deep=$('.deep');let lift=null;if(deep&&!calm){deep.classList.add('live');const world=$('.world',deep),rooms=$$('.room',deep),arts=$$('article',deep),bt=$$('.floors button',deep),st=$('.stage',deep),n=rooms.length;let p=-1,cur=0,step=0,cy=0;
+  const size=()=>{step=rooms[1].offsetTop-rooms[0].offsetTop;cy=(innerWidth<760?st.clientHeight*.33:st.clientHeight*.52)-rooms[0].offsetHeight/2};size();addEventListener('resize',size);
+  bt.forEach((b,i)=>b.onclick=()=>{const y=deep.offsetTop+(deep.offsetHeight-innerHeight)*i/(n-1);len?len.scrollTo(y,{duration:1.3}):scrollTo({top:y,behavior:'smooth'})});
+  lift=()=>{const r=deep.getBoundingClientRect(),vh=innerHeight;root.classList.toggle('sea',r.top<34&&r.bottom>34);if(r.top>vh||r.bottom<0)return false;const raw=clamp(-r.top/(r.height-vh))*(n-1),f=Math.floor(raw),t=raw-f,ease=f+(t<.5?4*t*t*t:1-(-2*t+2)**3/2);if(p<0)p=ease;const d=ease-p;p+=d*.14;
+    world.style.transform=`translate3d(0,${(cy-p*step).toFixed(1)}px,0)`;deep.style.setProperty('--d',(p/(n-1)).toFixed(3));$('.lift',deep).style.setProperty('--sw',(d*9).toFixed(2)+'deg');
+    const i=Math.round(p);if(i!==cur){cur=i;arts.forEach((a,k)=>a.classList.toggle('on',k===i));bt.forEach((b,k)=>k===i?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current'))}rooms.forEach((m,k)=>m.classList.toggle('on',k===i));return Math.abs(d)>.002}}
+
 /* one frame loop: only runs while something moves */
 const walks=$$('.line .me').map(el=>({el,sec:el.closest('section'),line:el.parentElement,x:0,k:0,on:false}));
 const tiles=$$('.tile').map(el=>({el,d:+el.dataset.d,x:0,y:0}));
@@ -42,6 +50,7 @@ function tick(){raf=0;let busy=false;const vh=innerHeight;
     if(calm)w.x=goal;else w.x+=dx*.09;const mv=!calm&&Math.abs(dx)>.6;if(mv){busy=true;w.k+=clamp(Math.abs(dx)*.02,.12,.3);if(Math.abs(dx)>4)w.f=dx<0?-1:1}
     w.el.style.transform=`translate3d(${w.x.toFixed(1)}px,${mv?(-Math.abs(Math.sin(w.k))*4).toFixed(1):0}px,0) scaleX(${w.f||1})`});
   if(!calm)tiles.forEach(t=>{const r=scrollY;if(r>vh*1.4)return;const gx=mx*t.d*26,gy=my*t.d*18-r*t.d*.34;t.x+=(gx-t.x)*.08;t.y+=(gy-t.y)*.12;if(Math.abs(gx-t.x)+Math.abs(gy-t.y)>.3)busy=true;t.el.style.transform=`translate3d(${t.x.toFixed(1)}px,${t.y.toFixed(1)}px,0)`});
+  if(lift&&lift())busy=true;
   if(busy)kick()}
 addEventListener('scroll',kick,{passive:true});addEventListener('resize',kick);
 if(matchMedia('(hover:hover)').matches)addEventListener('mousemove',e=>{if(scrollY>innerHeight)return;mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5;kick()},{passive:true});
@@ -55,6 +64,6 @@ const fu=$('.funds');if(fu){const box=$('.fdots',fu),me=$('.fme',fu),out=$('outp
   if(calm)show(bs[0]);else{out.textContent='0%';new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){o.disconnect();show(bs[0])}},{threshold:.35}).observe($('.fplot',fu))}}
 
 /* smooth wheel scrolling; touch keeps the phone's own */
-let len;if(!calm&&window.Lenis){root.style.scrollBehavior='auto';len=new Lenis({autoRaf:true,lerp:.11,allowNestedScroll:true,anchors:{offset:-76}})}
+if(!calm&&window.Lenis){root.style.scrollBehavior='auto';len=new Lenis({autoRaf:true,lerp:.11,allowNestedScroll:true,anchors:{offset:-76}})}
 window.KM={$,$$,calm,clamp};
 })();

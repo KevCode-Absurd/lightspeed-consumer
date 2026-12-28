@@ -7,6 +7,9 @@ GitHub: https://github.com/KevCode-Absurd
 ## In one line
 I learned consumers by selling to them, and I now build AI for the founders who do the same.
 
+## Why Lightspeed
+Lightspeed India's home page says possibility grows the deeper you go. That is how I learned business. On a consumer company I would go down five floors: the ad, the first order, the box, the second order and the profit.
+
 ## The app I am proudest of: an AI operating system for D2C brands
 - What it does: brings a store's orders, ads and costs into one place, checks them overnight, gives the team one short list each morning.
 - Built since 1 December 2026 with AI coding agents. More than 6,000 automated tests. Four brands run on it today.
@@ -27,7 +30,7 @@ I learned consumers by selling to them, and I now build AI for the founders who 
 ## Before this
 - 2019: B.E. Mechanical Engineering, Anna University, Chennai. Summer 2017 at Icam, Lille.
 - October 2019: founded AbsurdAI (chatbots for businesses) and Xperuse (marketing consultancy, more than Rs 80 lakh earned).
-- 2020 to 2024: performance marketing. 1,000+ campaigns, more than $10 million in client revenue, over $8 million of it attributed directly to my work. A jewellery brand grew from Rs 5 lakh to Rs 70 lakh a month in three years; repeat buyers went from 10% to 30%.
+- 2020 to 2024: performance marketing. 1,500+ campaigns, more than $10 million in client revenue, over $8 million of it attributed directly to my work. A jewellery brand grew from Rs 5 lakh to Rs 70 lakh a month in three years; repeat buyers went from 10% to 30%.
 - Peach Bucket: my own childproofing brand, run end to end. 100+ orders at a 15% net margin.
 - 2024 to 2026: MBA in finance, XLRI. XAT rank 3. CFA Level I passed; Level II exam written, result awaited.
 - 2025: M&A at Acumen Advisors. 1,000+ companies screened to about 60, 50+ one-pagers, three deal books.
@@ -45,9 +48,9 @@ I learned consumers by selling to them, and I now build AI for the founders who 
 - Lessons: let winners run, cut losers early, set a target price, and when one leg of a thesis breaks, look at all of it again.
 
 ## First three months
-- Two weeks: use the portfolio's consumer products as a customer and send notes.
-- One month: an agent that watches app rankings, reviews and new brand launches.
-- Three months: one theme with a clear recommendation.
+- Two weeks: use five consumer products from the portfolio as a paying customer and write one page on each.
+- One month: an agent that watches app rankings, reviews and new brand launches overnight and sends the team a brief each morning.
+- Three months: one consumer theme with a clear recommendation and ten founders I have met in it.
 
 ## Why I would be a good investor
 I have been the engineer, the marketer, the founder and the analyst, and I can build what I need to answer a question. AI lets one person test a product, study its customers and check its numbers in far less time than before. At Lightspeed that would reach many founders at once.
