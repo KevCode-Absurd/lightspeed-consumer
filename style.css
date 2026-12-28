@@ -176,3 +176,5 @@ html:not(.js) .bill,html:not(.js) .hintp{display:none}
 .logo[src*=zave]{filter:none;opacity:1}[data-theme=dark] .logo[src*=zave]{filter:invert(1)}.nb{white-space:nowrap}
 @media(min-width:821px){.links{gap:2px 13px}}
 @media(min-width:821px) and (max-width:1240px) and (max-height:820px){.fact .sp{height:38px;top:10px;right:10px}}
+/* the opening card's own words leave before the next scene's words arrive */
+.open.on .fact.now>*{opacity:var(--o,1);transition:none}.open.on .fact.now>.sp{opacity:0}
